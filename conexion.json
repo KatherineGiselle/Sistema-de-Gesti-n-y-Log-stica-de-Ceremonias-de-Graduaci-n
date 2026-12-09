@@ -1,0 +1,7 @@
+{
+  "Host": "127.0.0.1",
+  "Puerto": 5432,
+  "BaseDeDatos": "Teatro_calafornix",
+  "Usuario": "postgres",
+  "Contrasena": "Atunymoon2026"
+}

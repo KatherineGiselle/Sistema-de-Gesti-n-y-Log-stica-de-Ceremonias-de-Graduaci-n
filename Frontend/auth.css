@@ -1,0 +1,70 @@
+.auth-pantalla {
+  position: fixed; inset: 0; z-index: 5000; overflow-y: auto;
+  background: radial-gradient(circle at 20% 10%, #24345c 0%, #17233d 45%, #0f1629 100%);
+  display: flex; align-items: center; justify-content: center; padding: 24px 16px;
+  font-family: inherit;
+}
+.auth-pantalla.hidden { display: none; }
+.auth-tarjeta {
+  width: 100%; max-width: 440px; background: #fff; color: #1b2541; border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, .35); padding: 28px 28px 22px;
+}
+.auth-marca { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
+.auth-marca img { width: 48px; height: 48px; border-radius: 10px; }
+.auth-marca strong { display: block; font-size: 15px; line-height: 1.25; }
+.auth-marca span { font-size: 12px; color: #6b7590; }
+.auth-tarjeta h2 { margin: 0 0 4px; font-size: 22px; }
+.auth-tarjeta .auth-sub { margin: 0 0 18px; color: #5d6782; font-size: 14px; line-height: 1.45; }
+.auth-campo { display: block; margin-bottom: 12px; font-size: 13px; font-weight: 600; color: #3a4562; }
+.auth-campo input {
+  display: block; width: 100%; margin-top: 5px; padding: 11px 12px; font-size: 15px; border-radius: 9px;
+  border: 1px solid #cdd3e0; background: #fbfcfe; color: #1b2541; box-sizing: border-box;
+}
+.auth-campo select {
+  display: block; width: 100%; margin-top: 5px; padding: 10px 12px; font-size: 15px; border-radius: 9px;
+  border: 1px solid #cdd3e0; background: #fbfcfe; color: #1b2541; box-sizing: border-box;
+}
+.auth-campo select:focus,
+.auth-campo input:focus { outline: 2px solid #3b6fe0; outline-offset: 0; border-color: #3b6fe0; }
+.auth-contra { position: relative; }
+.auth-contra input { padding-right: 70px; }
+.auth-ver { position: absolute; right: 6px; bottom: 6px; border: 0; background: transparent; color: #3b6fe0; font-weight: 600; cursor: pointer; padding: 6px 8px; font-size: 12px; }
+.auth-boton {
+  width: 100%; padding: 12px; border: 0; border-radius: 10px; background: #17233d; color: #fff;
+  font-size: 15px; font-weight: 700; cursor: pointer; margin-top: 6px;
+}
+.auth-boton:disabled { opacity: .6; cursor: wait; }
+.auth-error { min-height: 18px; margin: 8px 0 0; color: #c0283f; font-size: 13px; font-weight: 600; }
+.auth-enlaces { display: flex; justify-content: space-between; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.auth-enlace { border: 0; background: none; color: #3b6fe0; cursor: pointer; font-size: 13px; padding: 0; text-decoration: underline; }
+.auth-reglas { list-style: none; padding: 0; margin: -4px 0 10px; font-size: 12px; color: #6b7590; }
+.auth-reglas li::before { content: "○ "; }
+.auth-reglas li.cumple { color: #18803f; }
+.auth-reglas li.cumple::before { content: "✓ "; }
+.auth-secreto {
+  font-family: "Courier New", monospace; font-size: 22px; font-weight: 700; letter-spacing: 1px; text-align: center;
+  background: #f3f5fa; border: 1px dashed #9aa6c2; border-radius: 10px; padding: 14px 10px; margin: 10px 0; user-select: all; word-break: break-all;
+}
+.auth-aviso { background: #fff6e5; border: 1px solid #f0c070; border-radius: 9px; padding: 10px 12px; font-size: 13px; color: #6a4b00; margin: 10px 0; line-height: 1.45; }
+.auth-check { display: flex; gap: 8px; align-items: flex-start; font-size: 13px; margin: 10px 0; }
+.auth-pie { margin-top: 16px; font-size: 11px; color: #8b94ab; text-align: center; }
+
+/* Configuración → usuarios */
+.cfg-tabs { display: flex; gap: 4px; margin: 0 0 16px; border-bottom: 1px solid #e3e7ef; flex-wrap: wrap; }
+.cfg-tab { border: 0; background: none; padding: 10px 14px; font-size: 14px; color: #5d6782; cursor: pointer; border-bottom: 3px solid transparent; }
+.cfg-tab.active { color: #17233d; font-weight: 700; border-bottom-color: #17233d; }
+.cfg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.cfg-dato { font-size: 13px; color: #5d6782; margin: 4px 0; }
+.cfg-dato strong { color: #1b2541; }
+.rol-chip { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 10px; background: #e8ecf5; color: #17233d; }
+.rol-chip.PRINCIPAL { background: #17233d; color: #fff; }
+.rol-chip.ADMINISTRADOR { background: #dfe9ff; color: #1d4bb8; }
+.rol-chip.OPERADOR { background: #e9f6ee; color: #18803f; }
+
+.auth-marca img.logo-galgo {
+  width: auto; height: 84px; max-width: 70px; border-radius: 0; background: none; object-fit: contain; flex-shrink: 0;
+}
+.brand img.brand-icon.logo-galgo {
+  width: auto !important; height: 76px !important; max-width: 60px; padding: 0 !important;
+  border-radius: 0 !important; background: none !important; box-shadow: none !important; object-fit: contain; flex-shrink: 0;
+}

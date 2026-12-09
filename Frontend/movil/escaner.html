@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="theme-color" content="#1b2541" />
+<title>Escáner de acceso · Teatro Cala-Fórnix</title>
+<link rel="stylesheet" href="/escaner.css" />
+</head>
+<body>
+
+<section id="pVincular" class="pantalla">
+  <div class="tarjeta">
+    <h1>Escáner de acceso</h1>
+    <p class="sub">Teatro Cala-Fórnix · ITT</p>
+    <p id="vincularTexto">Para usar este celular como estación, escanea con la cámara el <strong>QR de estación</strong> que aparece en la computadora de control (pestaña Acceso QR → Celulares).</p>
+    <p class="nota">Este celular no guarda ningún dato de los graduados. Al cerrar la pestaña o pulsar “Salir”, se borra el permiso.</p>
+  </div>
+</section>
+
+<section id="pEscanear" class="pantalla oculto">
+  <header class="barra">
+    <div>
+      <div id="estacionNombre" class="estacion">—</div>
+      <div id="eventoNombre" class="evento">—</div>
+    </div>
+    <div class="contador"><span id="contAceptados">0</span><small>aceptados</small></div>
+  </header>
+
+  <div class="visor" id="visor">
+    <video id="video" playsinline muted></video>
+    <div class="marco"><i></i><i></i><i></i><i></i></div>
+    <div id="visorAviso" class="visor-aviso">Pulsa “Iniciar cámara”</div>
+    <div id="resultado" class="resultado oculto" role="status" aria-live="assertive">
+      <div id="resIcono" class="res-icono"></div>
+      <div id="resTitulo" class="res-titulo"></div>
+      <div id="resNombre" class="res-nombre"></div>
+      <div id="resDetalle" class="res-detalle"></div>
+    </div>
+  </div>
+  <canvas id="lienzo" hidden></canvas>
+
+  <div class="controles">
+    <button id="btnCamara" class="btn principal">Iniciar cámara</button>
+    <label class="btn secundario" id="btnFoto">Tomar foto del QR<input type="file" id="inputFoto" accept="image/*" capture="environment" hidden /></label>
+    <form id="formManual" class="manual" autocomplete="off">
+      <input id="inputManual" placeholder="o escribe el código" autocapitalize="characters" spellcheck="false" />
+      <button class="btn secundario" type="submit">Validar</button>
+    </form>
+    <button id="btnSalir" class="btn salir">Salir</button>
+  </div>
+</section>
+
+<script src="/jsQR.js"></script>
+<script src="/escaner.js"></script>
+</body>
+</html>
